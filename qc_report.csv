@@ -1,6 +1,6 @@
 file,valid,reason,width,height,format,duplicate_group,is_duplicate,status
-sample_images\Screenshot 2026-07-11 122152.png,True,,852,647,PNG,,False,PASSED
-sample_images\Screenshot 2026-07-11 122300.png,True,,762,435,PNG,,False,PASSED
-sample_images\Screenshot 2026-07-11 122329 - Copy (2).png,True,,320,417,PNG,1.0,True,REJECTED: duplicate
-sample_images\Screenshot 2026-07-11 122329 - Copy.png,True,,320,417,PNG,1.0,True,REJECTED: duplicate
-sample_images\Screenshot 2026-07-11 122329.png,True,,320,417,PNG,1.0,True,REJECTED: duplicate
+sample_images\flower1.png,True,,852,647,PNG,,False,PASSED
+sample_images\flower2.png,True,,762,435,PNG,,False,PASSED
+sample_images\flower3.png,True,,320,417,PNG,1.0,True,REJECTED: duplicate
+sample_images\flower4.png,True,,320,417,PNG,1.0,True,REJECTED: duplicate
+sample_images\flower5.png,True,,320,417,PNG,1.0,True,REJECTED: duplicate
